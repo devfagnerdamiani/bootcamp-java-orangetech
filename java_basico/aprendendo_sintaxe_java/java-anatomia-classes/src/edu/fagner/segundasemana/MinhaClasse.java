@@ -1,3 +1,4 @@
+package edu.fagner.segundasemana;
 public class MinhaClasse {
     public static void main(String[] args) {
 
